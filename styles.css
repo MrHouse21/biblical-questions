@@ -57,7 +57,6 @@ header {
 }
 
 nav a {
-  margin: 0 1rem;
   text-decoration: none;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
@@ -73,4 +72,28 @@ footer {
   padding-top: 1rem;
   text-align: center;
   color: #555555;
+}
+
+.question-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.question-cards li {
+  flex: 1 1 200px;
+  background-color: #ffffff;
+  border: 1px solid #e0d6bd;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
 }
