@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family:
     Georgia,
@@ -24,4 +28,16 @@ a {
 img {
   max-width: 100%;
   height: auto;
+}
+
+.verse {
+  background-color: #ffffff;
+  border-left: 4px solid #8a6d1d;
+  padding: 1rem 1.5rem;
+  margin: 2rem 0;
+}
+
+.tagline {
+  font-style: italic;
+  color: #555555;
 }
