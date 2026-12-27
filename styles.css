@@ -97,3 +97,46 @@ nav {
   gap: 2rem;
   flex-wrap: wrap;
 }
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th, td {
+  border: 1px solid #e0d6bd;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+thead th {
+  background-color: #1b2a4a;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+caption {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  padding: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  th, td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}
