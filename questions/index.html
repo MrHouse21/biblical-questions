@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Questions | Biblical Questions</title>
+    <title>Questions | Bible 911</title>
+    <link rel="icon" href="../images/logo.webp" />
   </head>
   <body>
     <header>
@@ -19,6 +20,7 @@
     <main>
       <p>Browse biblical questions by topic.</p>
 
+      <!-- TODO: question list will come from the database later -->
       <ul>
         <li><a href="prayer.html">What does the Bible say about prayer?</a></li>
         <li><a href="who-was-jesus.html">Who was Jesus?</a></li>
@@ -29,37 +31,43 @@
         </li>
       </ul>
 
-<section>
-  <h2>Choose your depth</h2>
-  <table>
-    <caption>Bible 911 answer depth levels</caption>
-    <thead>
-      <tr>
-        <th scope="col">Depth</th>
-        <th scope="col">Reading time</th>
-        <th scope="col">What you get</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th scope="row">Quick answer</th>
-        <td>About 5 minutes</td>
-        <td>The main answer and key verses</td>
-      </tr>
-      <tr>
-        <th scope="row">Standard answer</th>
-        <td>15–30 minutes</td>
-        <td>Context, common objections, and application</td>
-      </tr>
-      <tr>
-        <th scope="row">Deep dive</th>
-        <td>1–5 hours</td>
-        <td>Full study, background, original languages, further reading</td>
-      </tr>
-    </tbody>
-  </table>
-</section>
+      <!-- Depth levels: scope tells screen readers which cells each header labels -->
+      <section>
+        <h2>Choose your depth</h2>
+        <table>
+          <caption>
+            Bible 911 answer depth levels
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Depth</th>
+              <th scope="col">Reading time</th>
+              <th scope="col">What you get</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Quick answer</th>
+              <td>About 5 minutes</td>
+              <td>The main answer and key verses</td>
+            </tr>
+            <tr>
+              <th scope="row">Standard answer</th>
+              <td>15–30 minutes</td>
+              <td>Context, common objections, and application</td>
+            </tr>
+            <tr>
+              <th scope="row">Deep dive</th>
+              <td>1–5 hours</td>
+              <td>
+                Full study, background, original languages, further reading
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
+      <!-- TODO: form does not send anywhere yet; backend comes in the server phase -->
       <section>
         <h2>Ask a question</h2>
         <p>Don’t see your question yet? Send it in.</p>

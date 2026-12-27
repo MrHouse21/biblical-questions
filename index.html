@@ -1,72 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Biblical Questions</title>
-</head>
-<body>
-  <header>
-    <h1>Biblical Questions</h1>
-    <p>Answers with Scripture, context, and plain-English explanations.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bible 911</title>
+    <meta
+      name="description"
+      content="Biblical answers at the depth you need — 5 minutes or 5 hours."
+    />
 
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="questions/index.html">Questions</a>
-      <a href="about.html">About</a>
-    </nav>
-  </header>
+    <link rel="icon" href="images/logo.webp" />
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/logo.webp"
+        alt="Bible 911 logo"
+        width="120"
+        height="120"
+      />
+      <h1>Bible 911</h1>
+      <p>Answers with Scripture, context, and plain-English explanations.</p>
 
-<main>
-  <section>
-    <h2>Welcome to Biblical Questions</h2>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="questions/index.html">Questions</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
 
-    <form action="questions/index.html" method="get">
-      <label for="question-search">Search questions:</label>
-      <input
-        id="question-search"
-        name="q"
-        type="search"
-        placeholder="Enter your question"
-      >
-      <button type="submit">Search</button>
-    </form>
-  </section>
+    <!-- Homepage is a doorway: search and featured questions, not the whole library -->
+    <main>
+      <figure>
+        <img
+          src="images/open-bible.webp"
+          alt="Simple illustration of an open Bible with a cross rising from its pages"
+          width="1536"
+          height="864"
+        />
+        <figcaption>
+          Answers with Scripture, context, and plain-English explanations.
+        </figcaption>
+      </figure>
+      <section>
+        <h2>Welcome to Bible 911</h2>
 
-  <section>
-    <h2>Start here</h2>
-    <p>New to the Bible or wrestling with a hard question? Start with one of these.</p>
+        <!-- TODO: search needs JavaScript; wired up in the JS phase -->
+        <form action="questions/index.html" method="get">
+          <label for="question-search">Search questions:</label>
+          <input
+            id="question-search"
+            name="q"
+            type="search"
+            placeholder="Enter your question"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </section>
 
-    <ul>
-      <li>
-        <a href="questions/prayer.html">
-          What does the Bible say about prayer?
-        </a>
-      </li>
-      <li>
-        <a href="questions/who-was-jesus.html">
-          Who was Jesus?
-        </a>
-      </li>
-      <li>
-        <a href="questions/start-reading-the-bible.html">
-          How do I start reading the Bible?
-        </a>
-      </li>
-    </ul>
-  </section>
+      <!-- Featured questions: hand-picked starting points -->
+      <section>
+        <h2>Start here</h2>
+        <p>
+          New to the Bible or wrestling with a hard question? Start with one of
+          these.
+        </p>
 
-  <section>
-    <h2>Browse questions</h2>
-    <p>
-      Looking for something specific?
-      <a href="questions/index.html">Browse all questions</a>.
-    </p>
-  </section>
-</main>
+        <ul>
+          <li>
+            <a href="questions/prayer.html">
+              What does the Bible say about prayer?
+            </a>
+          </li>
+          <li>
+            <a href="questions/who-was-jesus.html"> Who was Jesus? </a>
+          </li>
+          <li>
+            <a href="questions/start-reading-the-bible.html">
+              How do I start reading the Bible?
+            </a>
+          </li>
+        </ul>
+      </section>
 
-  <footer>
-    <p>Built by Chris House</p>
-  </footer>
-</body>
+      <section>
+        <h2>Browse questions</h2>
+        <p>
+          Looking for something specific?
+          <a href="questions/index.html">Browse all questions</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built by Chris House</p>
+    </footer>
+  </body>
 </html>
