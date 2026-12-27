@@ -1,32 +1,89 @@
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Questions | Biblical Questions</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <h1>Questions</h1>
+      <h1>Questions</h1>
 
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="index.html">Questions</a>
-            <a href="../about.html">About</a>
-        </nav>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="index.html">Questions</a>
+        <a href="../about.html">About</a>
+      </nav>
     </header>
 
     <main>
-        <p>Browse biblical questions by topic.</p>
+      <p>Browse biblical questions by topic.</p>
 
-        <ul>
-            <li><a href="prayer.html">What does the Bible say about prayer?</a></li>
-            <li><a href="who-was-jesus.html">Who was Jesus?</a></li>
-            <li><a href="start-reading-the-bible.html">How do I start reading the Bible?</a></li>
-        </ul>
+      <ul>
+        <li><a href="prayer.html">What does the Bible say about prayer?</a></li>
+        <li><a href="who-was-jesus.html">Who was Jesus?</a></li>
+        <li>
+          <a href="start-reading-the-bible.html"
+            >How do I start reading the Bible?</a
+          >
+        </li>
+      </ul>
+
+      <section>
+        <h2>Ask a question</h2>
+        <p>Don’t see your question yet? Send it in.</p>
+
+        <form action="index.html" method="get">
+          <p>
+            <label for="asker-name">Your name</label><br />
+            <input
+              id="asker-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+            />
+          </p>
+
+          <p>
+            <label for="asker-email">Email</label><br />
+            <input
+              id="asker-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+            />
+          </p>
+
+          <p>
+            <label for="question-category">Category</label><br />
+            <select id="question-category" name="category">
+              <option value="prayer">Prayer</option>
+              <option value="jesus">Jesus</option>
+              <option value="salvation">Salvation</option>
+              <option value="church">Church</option>
+              <option value="end-times">End times</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="question-text">Your question</label><br />
+            <textarea
+              id="question-text"
+              name="question"
+              rows="5"
+              required
+              placeholder="Type your biblical question here"
+            ></textarea>
+          </p>
+
+          <button type="submit">Send question</button>
+        </form>
+      </section>
     </main>
 
     <footer>
-        <p>Built by Chris House</p>
+      <p>Built by Chris House</p>
     </footer>
-</body>
+  </body>
 </html>

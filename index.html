@@ -1,15 +1,38 @@
-<header>
-  <h1>Biblical Questions</h1>
-  <p>Answers with Scripture, context, and plain-English explanations.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblical Questions</title>
+</head>
+<body>
+  <header>
+    <h1>Biblical Questions</h1>
+    <p>Answers with Scripture, context, and plain-English explanations.</p>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="questions/index.html">Questions</a>
-    <a href="about.html">About</a>
-  </nav>
-</header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="questions/index.html">Questions</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
 <main>
+  <section>
+    <h2>Welcome to Biblical Questions</h2>
+
+    <form action="questions/index.html" method="get">
+      <label for="question-search">Search questions:</label>
+      <input
+        id="question-search"
+        name="q"
+        type="search"
+        placeholder="Enter your question"
+      >
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
   <section>
     <h2>Start here</h2>
     <p>New to the Bible or wrestling with a hard question? Start with one of these.</p>
@@ -42,6 +65,8 @@
   </section>
 </main>
 
-<footer>
-  <p>Built by Chris House</p>
-</footer>
+  <footer>
+    <p>Built by Chris House</p>
+  </footer>
+</body>
+</html>
