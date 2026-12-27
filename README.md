@@ -1,6 +1,8 @@
 # Bible 911
 
-Biblical answers at the depth you need — 5 minutes or 5 hours.
+Biblical answers at the depth you need — 5 minutes or 5 hours.\
+
+Live site: https://mrhouse21.github.io/biblical-questions/
 
 ## What it does
 
