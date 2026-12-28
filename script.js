@@ -54,3 +54,12 @@ function formatQuestionCount(count) {
   const label = count === 1 ? "question" : "questions";
   return `${count} ${label}`;
 }
+
+const titles = questions.map((q) => q.title);
+console.log(titles);
+
+const beginnerQuestions = questions.filter((q) => q.tags.includes("beginner"));
+console.log(beginnerQuestions.length);
+
+const jesusQuestion = questions.find((q) => q.slug === "who-was-jesus");
+console.log(jesusQuestion.title);
