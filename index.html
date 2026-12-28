@@ -21,7 +21,9 @@
         height="120"
       />
       <h1>Bible 911</h1>
-      <p class="tagline">Answers with Scripture, context, and plain-English explanations.</p>
+      <p class="tagline">
+        Answers with Scripture, context, and plain-English explanations.
+      </p>
 
       <nav>
         <a href="index.html">Home</a>
@@ -60,13 +62,15 @@
         <!-- TODO: search needs JavaScript; wired up in the JS phase -->
         <form action="questions/index.html" method="get">
           <label for="question-search">Search questions:</label>
-          <input
-            id="question-search"
-            name="q"
-            type="search"
-            placeholder="Enter your question"
-          />
-          <button type="submit">Search</button>
+          <div class="search-row">
+            <input
+              id="question-search"
+              name="q"
+              type="search"
+              placeholder="Enter your question"
+            />
+            <button type="submit">Search</button>
+          </div>
         </form>
       </section>
 

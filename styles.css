@@ -1,14 +1,20 @@
+/* Bible 911 palette: define once, use everywhere */
+:root {
+  --navy: #1b2a4a;
+  --gold: #8a6d1d;
+  --parchment: #faf6ee;
+  --ink: #222222;
+  --border: #e0d6bd;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
-  font-family:
-    Georgia,
-    Times New Roman,
-    serif;
-  background-color: #faf6ee;
-  color: #222222;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: var(--parchment);
+  color: var(--ink);
   line-height: 1.6;
   margin: 0;
   padding: 1rem;
@@ -17,12 +23,12 @@ body {
 h1,
 h2,
 h3 {
-  color: #1b2a4a;
+  color: var(--navy);
   font-family: Arial, Helvetica, sans-serif;
 }
 
 a {
-  color: #8a6d1d;
+  color: var(--gold);
 }
 
 img {
@@ -32,7 +38,7 @@ img {
 
 .verse {
   background-color: #ffffff;
-  border-left: 4px solid #8a6d1d;
+  border-left: 4px solid var(--gold);
   padding: 1rem 1.5rem;
   margin: 2rem 0;
 }
@@ -42,6 +48,7 @@ img {
   color: #555555;
 }
 
+/* Layout: centered column */
 header,
 main,
 footer {
@@ -52,7 +59,7 @@ footer {
 header {
   text-align: center;
   padding: 2rem 0 1rem;
-  border-bottom: 2px solid #1b2a4a;
+  border-bottom: 2px solid var(--navy);
   margin-bottom: 2rem;
 }
 
@@ -74,6 +81,7 @@ footer {
   color: #555555;
 }
 
+/* Question cards */
 .question-cards {
   display: flex;
   flex-wrap: wrap;
@@ -85,7 +93,7 @@ footer {
 .question-cards li {
   flex: 1 1 200px;
   background-color: #ffffff;
-  border: 1px solid #e0d6bd;
+  border: 1px solid var(--border);
   border-radius: 8px;
   padding: 1rem;
   text-align: center;
@@ -110,13 +118,13 @@ table {
 
 th,
 td {
-  border: 1px solid #e0d6bd;
+  border: 1px solid var(--border);
   padding: 0.75rem;
   text-align: left;
 }
 
 thead th {
-  background-color: #1b2a4a;
+  background-color: var(--navy);
   color: #ffffff;
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -125,22 +133,6 @@ caption {
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
   padding: 0.5rem;
-}
-
-@media (max-width: 600px) {
-  body {
-    padding: 0.5rem;
-  }
-
-  h1 {
-    font-size: 1.75rem;
-  }
-
-  th,
-  td {
-    padding: 0.5rem;
-    font-size: 0.9rem;
-  }
 }
 
 input,
@@ -169,12 +161,12 @@ textarea {
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid #8a6d1d;
+  outline: 2px solid var(--gold);
   outline-offset: 1px;
 }
 
 button {
-  background-color: #1b2a4a;
+  background-color: var(--navy);
   color: #ffffff;
   border: none;
   border-radius: 6px;
@@ -186,5 +178,31 @@ button {
 }
 
 button:hover {
-  background-color: #8a6d1d;
+  background-color: var(--gold);
+}
+
+.search-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-row input {
+  flex: 1;
+}
+
+/* Mobile: tighter spacing under 600px */
+@media (max-width: 600px) {
+  body {
+    padding: 0.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  th,
+  td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
 }
