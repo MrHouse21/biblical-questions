@@ -1,15 +1,25 @@
 const siteName = "Bible 911";
-const depthMinutes = 20;
 
 let questions = 3;
 
-if (depthMinutes <= 5) {
-  console.log("Quick answer");
-} else if (depthMinutes <= 30) {
-  console.log("Standard answer");
-} else {
-  console.log("Deep dive");
+function getDepthLabel(minutes) {
+  if (minutes <= 5) {
+    return "Quick answer";
+  } else if (minutes <= 30) {
+    return "Standard answer";
+  } else {
+    return "Deep dive";
+  }
 }
 
-const label = questions === 1 ? "question" : "questions";
-console.log(`${questions} ${label}`);
+console.log(getDepthLabel(5));
+console.log(getDepthLabel(20));
+console.log(getDepthLabel(120));
+
+function formatQuestionCount(count) {
+  const label = count === 1 ? "question" : "questions";
+  return `${count} ${label}`;
+}
+
+console.log(formatQuestionCount(1));
+console.log(formatQuestionCount(3));
