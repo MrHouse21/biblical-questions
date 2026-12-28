@@ -1,21 +1,44 @@
 const siteName = "Bible 911";
 
 const questions = [
-  "How do I pray?",
-  "Who was Jesus?",
-  "Where do I start reading the Bible?",
+  {
+    title: "Who was Jesus?",
+    slug: "who-was-jesus",
+    tags: ["jesus", "gospel"],
+    answers: {
+      quick: { minutes: 5, text: "..." },
+      standard: { minutes: 20, text: "..." },
+      deep: { minutes: 120, text: "..." },
+    },
+  },
+  {
+    title: "How do I pray?",
+    slug: "how-do-i-pray",
+    tags: ["prayer", "beginner"],
+    answers: {
+      quick: { minutes: 5, text: "..." },
+      standard: { minutes: 20, text: "..." },
+      deep: { minutes: 120, text: "..." },
+    },
+  },
+  {
+    title: "Where do I start reading the Bible?",
+    slug: "start-reading-the-bible",
+    tags: ["bible", "beginner"],
+    answers: {
+      quick: { minutes: 5, text: "..." },
+      standard: { minutes: 20, text: "..." },
+      deep: { minutes: 120, text: "..." },
+    },
+  },
 ];
 
-console.log(questions.length);
-console.log(questions[0]);
-console.log(questions[questions.length - 1]);
-
-questions.push("Why does God allow suffering?");
-console.log(formatQuestionCount(questions.length));
-
 for (const question of questions) {
-  console.log(question);
+  console.log(
+    `${question.title} — quick: ${question.answers.quick.minutes} min`,
+  );
 }
+console.log(formatQuestionCount(questions.length));
 
 function getDepthLabel(minutes) {
   if (minutes <= 5) {
@@ -27,14 +50,7 @@ function getDepthLabel(minutes) {
   }
 }
 
-console.log(getDepthLabel(5));
-console.log(getDepthLabel(20));
-console.log(getDepthLabel(120));
-
 function formatQuestionCount(count) {
   const label = count === 1 ? "question" : "questions";
   return `${count} ${label}`;
 }
-
-console.log(formatQuestionCount(1));
-console.log(formatQuestionCount(3));
