@@ -1,6 +1,21 @@
 const siteName = "Bible 911";
 
-let questions = 3;
+const questions = [
+  "How do I pray?",
+  "Who was Jesus?",
+  "Where do I start reading the Bible?",
+];
+
+console.log(questions.length);
+console.log(questions[0]);
+console.log(questions[questions.length - 1]);
+
+questions.push("Why does God allow suffering?");
+console.log(formatQuestionCount(questions.length));
+
+for (const question of questions) {
+  console.log(question);
+}
 
 function getDepthLabel(minutes) {
   if (minutes <= 5) {
